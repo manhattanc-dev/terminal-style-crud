@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Courier New', monospace;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #000;
+  color: #00ff41;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.App {
+  text-align: center;
+  padding: 20px;
+}
+
+button {
+  background-color: transparent;
+  color: #00ff41;
+  border: 1px solid #00ff41;
+  padding: 4px 8px;
+  border-radius: 0;
+  cursor: pointer;
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  margin: 5px;
+  text-transform: uppercase;
+}
+
+button:hover {
+  background-color: #00ff41;
+  color: #000;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  background-color: transparent;
+  border: 1px solid #00ff41;
+  margin: 8px 0;
+  padding: 12px;
+  border-radius: 0;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1 {
+  color: #00ff41;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  border-bottom: 2px solid #00ff41;
+  padding-bottom: 10px;
+  display: inline-block;
+}
